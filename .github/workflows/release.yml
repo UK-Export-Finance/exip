@@ -86,7 +86,7 @@ jobs:
 
     steps:
       - name: Repository 🗂️
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Deploy ⚡
         uses: ./.github/actions/mysql
@@ -123,7 +123,7 @@ jobs:
 
     steps:
       - name: Repository 🗂️🌎
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Port ⭕️
         run: |
@@ -207,7 +207,7 @@ jobs:
 
     steps:
       - name: Repository 🗂️
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Notification  🔔
         uses: ./.github/actions/notify
