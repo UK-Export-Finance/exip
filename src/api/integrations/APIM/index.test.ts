@@ -71,7 +71,7 @@ describe('integrations/APIM', () => {
   });
 
   describe('getCisCountries', () => {
-    const url = `${APIM_MDM_URL}${APIM_MDM.MARKETS}`;
+    const url = `${APIM_MDM_URL}/v1/${APIM_MDM.MARKETS}`;
 
     describe('when a 200 status and data is returned', () => {
       it('should return success=true and data', async () => {
@@ -120,7 +120,7 @@ describe('integrations/APIM', () => {
   });
 
   describe('getCurrencies', () => {
-    const url = `${APIM_MDM_URL}${APIM_MDM.CURRENCY}`;
+    const url = `${APIM_MDM_URL}/v1/${APIM_MDM.CURRENCY}`;
 
     describe('when a 200 status and data is returned', () => {
       it('should return success=true and data', async () => {
@@ -169,7 +169,7 @@ describe('integrations/APIM', () => {
   });
 
   describe('getCurrenciesExchange', () => {
-    const url = `${APIM_MDM_URL}${APIM_MDM.CURRENCY_EXCHANGE}`;
+    const url = `${APIM_MDM_URL}/v2/ods/${APIM_MDM.CURRENCY_EXCHANGE}`;
 
     const mockSource = GBP;
     const mockTarget = USD;
@@ -221,7 +221,7 @@ describe('integrations/APIM', () => {
   });
 
   describe('sendEmail', () => {
-    const url = `${APIM_MDM_URL}${APIM_MDM.EMAIL}`;
+    const url = `${APIM_MDM_URL}/v1/${APIM_MDM.EMAIL}`;
 
     const mockTemplateId = 'mock-template-id';
     const mockSendToEmailAddress = 'mock@email.com';

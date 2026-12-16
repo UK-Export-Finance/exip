@@ -56,7 +56,7 @@ const APIM = {
 
       const response = await axios({
         method: 'get',
-        url: `${APIM_MDM_URL}${APIM_MDM.MARKETS}`,
+        url: `${APIM_MDM_URL}/v1/${APIM_MDM.MARKETS}`,
         headers: {
           'Content-Type': 'application/json',
           [String(APIM_MDM_KEY)]: APIM_MDM_VALUE,
@@ -86,7 +86,7 @@ const APIM = {
 
       const response = await axios({
         method: 'get',
-        url: `${APIM_MDM_URL}${APIM_MDM.CURRENCY}`,
+        url: `${APIM_MDM_URL}/v1/${APIM_MDM.CURRENCY}`,
         headers: {
           'Content-Type': 'application/json',
           [String(APIM_MDM_KEY)]: APIM_MDM_VALUE,
@@ -116,7 +116,7 @@ const APIM = {
 
       const response = await axios({
         method: 'get',
-        url: `${APIM_MDM_URL}${APIM_MDM.CURRENCY_EXCHANGE}`,
+        url: `${APIM_MDM_URL}/v2/ods/${APIM_MDM.CURRENCY_EXCHANGE}`,
         headers: {
           'Content-Type': 'application/json',
           [String(APIM_MDM_KEY)]: APIM_MDM_VALUE,
@@ -155,7 +155,7 @@ const APIM = {
 
       const response: ApimSendEmailResponse = await axios({
         method: 'post',
-        url: `${APIM_MDM_URL}${APIM_MDM.EMAIL}`,
+        url: `${APIM_MDM_URL}/v1/${APIM_MDM.EMAIL}`,
         headers: {
           'Content-Type': 'application/json',
           [String(APIM_MDM_KEY)]: APIM_MDM_VALUE,
